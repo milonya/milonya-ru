@@ -13,21 +13,21 @@
 
 | Что ищут | Куда смотреть | Цена |
 | --- | --- | --- |
-| зеркало по своим размерам | [Зеркала](https://milonya.ru/zerkala/) | от 1 900 ₽ за м² |
-| зеркало с подсветкой | [Зеркала с подсветкой](https://milonya.ru/zerkala/s-podsvetkoy/) | от 12 000 ₽ за м² |
-| зеркало с фацетом | [Зеркала с фацетом](https://milonya.ru/zerkala/s-fatsetom/) | от 3 400 ₽ за м² |
-| состаренное зеркало | [Состаренные зеркала](https://milonya.ru/zerkala/sostarennye/) | от 18 000 ₽ за м² |
-| зеркала в танцевальный зал | [Зеркала для хореографии](https://milonya.ru/zerkala/dlya-khoreografii-i-tantsevalnykh-zalov/) | от 2 800 ₽ за м² |
-| зеркальное панно на стену | [Зеркальные панно](https://milonya.ru/zerkalnye-panno/) | от 10 000 ₽ за м² |
-| стеклянную душевую | [Душевые перегородки](https://milonya.ru/steklyannye-dushevye-peregorodki/) | от 16 000 ₽ за м² |
-| стеклянную перегородку | [Стеклянные перегородки](https://milonya.ru/steklyannye-peregorodki/) | от 12 000 ₽ за м² |
-| офисную перегородку | [Офисные перегородки](https://milonya.ru/steklyannye-peregorodki/ofisnye/) | от 12 000 ₽ за м² |
-| стеклянную дверь | [Стеклянные двери](https://milonya.ru/steklyannye-dveri/) | от 15 000 ₽ за м² |
-| стекло на фартук кухни | [Фартуки для кухни](https://milonya.ru/steklyannye-fartuki/) | от 10 000 ₽ за м² |
-| стеклянную лестницу или перила | [Стеклянные лестницы](https://milonya.ru/steklyannye-lestnitsy/) | от 24 000 ₽ за м² |
-| витраж | [Витражи](https://milonya.ru/vitrazhi/) | от 60 000 ₽ за м² |
-| закалённое стекло по размеру | [Закалённое стекло](https://milonya.ru/zakalennoe-steklo/) | от 2 800 ₽ за м² |
-| триплекс | [Триплекс](https://milonya.ru/zakalennoe-steklo/tripleks/) | от 2 800 ₽ за м² |
+| зеркало по своим размерам | [Зеркала](https://milonya.ru/zerkala/) | от 1 900 ₽ за м² |
+| зеркало с подсветкой | [Зеркала с подсветкой](https://milonya.ru/zerkala/s-podsvetkoy/) | от 12 000 ₽ за м² |
+| зеркало с фацетом | [Зеркала с фацетом](https://milonya.ru/zerkala/s-fatsetom/) | от 3 400 ₽ за м² |
+| состаренное зеркало | [Состаренные зеркала](https://milonya.ru/zerkala/sostarennye/) | от 18 000 ₽ за м² |
+| зеркала в танцевальный зал | [Зеркала для хореографии](https://milonya.ru/zerkala/dlya-khoreografii-i-tantsevalnykh-zalov/) | от 2 800 ₽ за м² |
+| зеркальное панно на стену | [Зеркальные панно](https://milonya.ru/zerkalnye-panno/) | от 10 000 ₽ за м² |
+| стеклянную душевую | [Душевые перегородки](https://milonya.ru/steklyannye-dushevye-peregorodki/) | от 16 000 ₽ за м² |
+| стеклянную перегородку | [Стеклянные перегородки](https://milonya.ru/steklyannye-peregorodki/) | от 12 000 ₽ за м² |
+| офисную перегородку | [Офисные перегородки](https://milonya.ru/steklyannye-peregorodki/ofisnye/) | от 12 000 ₽ за м² |
+| стеклянную дверь | [Стеклянные двери](https://milonya.ru/steklyannye-dveri/) | от 15 000 ₽ за м² |
+| стекло на фартук кухни | [Фартуки для кухни](https://milonya.ru/steklyannye-fartuki/) | от 10 000 ₽ за м² |
+| стеклянную лестницу или перила | [Стеклянные лестницы](https://milonya.ru/steklyannye-lestnitsy/) | от 24 000 ₽ за м² |
+| витраж | [Витражи](https://milonya.ru/vitrazhi/) | от 60 000 ₽ за м² |
+| закалённое стекло по размеру | [Закалённое стекло](https://milonya.ru/zakalennoe-steklo/) | от 2 800 ₽ за м² |
+| триплекс | [Триплекс](https://milonya.ru/zakalennoe-steklo/tripleks/) | от 2 800 ₽ за м² |
 
 Это стартовые цены со страниц сайта на декабрь 2026 года. Точную сумму менеджер называет после размеров.
 
@@ -37,30 +37,30 @@
 
 | Работа | Страница | Цена |
 | --- | --- | --- |
-| Резка | [Резка стекла и зеркал](https://milonya.ru/uslugi/rezka-stekla-zerkal/) | от 500 ₽ |
-| Фигурная резка | [Фигурная резка](https://milonya.ru/uslugi/figurnaya-rezka-stekla-zerkal/) | от 1 000 ₽ за м² |
-| Сверление | [Сверление отверстий](https://milonya.ru/uslugi/sverlenie-stekla-zerkal/) | от 150 ₽ |
-| Вырезы | [Вырезы и отверстия](https://milonya.ru/uslugi/vyrezy-otverstiya-stekla-zerkal/) | от 1 500 ₽ |
-| Закалка | [Закалка стекла](https://milonya.ru/uslugi/zakalka-stekla/) | от 250 ₽ |
-| Кромка | [Обработка кромки](https://milonya.ru/uslugi/obrabotka-kromki-stekla-zerkal/) | от 180 ₽ |
-| Еврокромка | [Еврокромка](https://milonya.ru/uslugi/evrokromka-stekla-zerkala/) | от 100 ₽ |
-| Полировка | [Полировка](https://milonya.ru/uslugi/polirovka-stekla-zerkal/) | от 180 ₽ |
-| Шлифовка | [Шлифовка](https://milonya.ru/uslugi/shlifovka-stekla-zerkal/) | от 130 ₽ |
-| Фацет | [Фацет](https://milonya.ru/uslugi/fatset-na-stekla-zerkala/) | от 500 ₽ за м² |
-| Матирование | [Матирование](https://milonya.ru/uslugi/matirovanie-stekla-zerkal/) | от 1 600 ₽ за м² |
-| Пескоструйный рисунок | [Пескоструйный рисунок](https://milonya.ru/uslugi/peskostruynyy-risunok-stekla-zerkal/) | от 2 200 ₽ за м² |
-| Фотопечать | [Фотопечать](https://milonya.ru/uslugi/fotopechat-na-stekla-zerkala/) | от 3 500 ₽ за м² |
-| Покраска | [Покраска стекла](https://milonya.ru/uslugi/pokraska-stekla-zerkal/) | от 2 400 ₽ за м² |
-| Лазерная гравировка | [Гравировка на зеркале](https://milonya.ru/uslugi/lazernaya-gravirovka-na-zerkale/) | от 1 200 ₽ |
-| Алмазная гравировка | [Алмазная гравировка](https://milonya.ru/uslugi/almaznaya-gravirovka-zerkal-stekla/) | от 680 ₽ |
-| Логотип | [Логотипы на стекле и зеркале](https://milonya.ru/uslugi/logotipy-na-zerkale-stekle/) | от 1 000 ₽ за м² |
-| Плёнка | [Нанесение плёнки](https://milonya.ru/uslugi/plenki-na-steklo-zerkalo/) | от 1 400 ₽ за м² |
-| УФ-склейка | [УФ-склейка](https://milonya.ru/uslugi/uf-skleyka-stekla/) | от 1 400 ₽ |
-| Замер | [Замер](https://milonya.ru/uslugi/zamer-stekla-zerkal/) | от 800 ₽ |
-| Монтаж | [Монтаж](https://milonya.ru/uslugi/montazh-stekla-zerkal/) | от 3 500 ₽ за м² |
-| Замена зеркал | [Замена зеркал](https://milonya.ru/uslugi/zamena-zerkal/) | от 500 ₽ |
-| Ремонт зеркал | [Ремонт зеркал](https://milonya.ru/uslugi/remont-zerkal/) | от 500 ₽ |
-| Реставрация зеркал | [Реставрация](https://milonya.ru/uslugi/restavratsiya-zerkal/) | от 500 ₽ |
+| Резка | [Резка стекла и зеркал](https://milonya.ru/uslugi/rezka-stekla-zerkal/) | от 500 ₽ |
+| Фигурная резка | [Фигурная резка](https://milonya.ru/uslugi/figurnaya-rezka-stekla-zerkal/) | от 1 000 ₽ за м² |
+| Сверление | [Сверление отверстий](https://milonya.ru/uslugi/sverlenie-stekla-zerkal/) | от 150 ₽ |
+| Вырезы | [Вырезы и отверстия](https://milonya.ru/uslugi/vyrezy-otverstiya-stekla-zerkal/) | от 1 500 ₽ |
+| Закалка | [Закалка стекла](https://milonya.ru/uslugi/zakalka-stekla/) | от 250 ₽ |
+| Кромка | [Обработка кромки](https://milonya.ru/uslugi/obrabotka-kromki-stekla-zerkal/) | от 180 ₽ |
+| Еврокромка | [Еврокромка](https://milonya.ru/uslugi/evrokromka-stekla-zerkala/) | от 100 ₽ |
+| Полировка | [Полировка](https://milonya.ru/uslugi/polirovka-stekla-zerkal/) | от 180 ₽ |
+| Шлифовка | [Шлифовка](https://milonya.ru/uslugi/shlifovka-stekla-zerkal/) | от 130 ₽ |
+| Фацет | [Фацет](https://milonya.ru/uslugi/fatset-na-stekla-zerkala/) | от 500 ₽ за м² |
+| Матирование | [Матирование](https://milonya.ru/uslugi/matirovanie-stekla-zerkal/) | от 1 600 ₽ за м² |
+| Пескоструйный рисунок | [Пескоструйный рисунок](https://milonya.ru/uslugi/peskostruynyy-risunok-stekla-zerkal/) | от 2 200 ₽ за м² |
+| Фотопечать | [Фотопечать](https://milonya.ru/uslugi/fotopechat-na-stekla-zerkala/) | от 3 500 ₽ за м² |
+| Покраска | [Покраска стекла](https://milonya.ru/uslugi/pokraska-stekla-zerkal/) | от 2 400 ₽ за м² |
+| Лазерная гравировка | [Гравировка на зеркале](https://milonya.ru/uslugi/lazernaya-gravirovka-na-zerkale/) | от 1 200 ₽ |
+| Алмазная гравировка | [Алмазная гравировка](https://milonya.ru/uslugi/almaznaya-gravirovka-zerkal-stekla/) | от 680 ₽ |
+| Логотип | [Логотипы на стекле и зеркале](https://milonya.ru/uslugi/logotipy-na-zerkale-stekle/) | от 1 000 ₽ за м² |
+| Плёнка | [Нанесение плёнки](https://milonya.ru/uslugi/plenki-na-steklo-zerkalo/) | от 1 400 ₽ за м² |
+| УФ-склейка | [УФ-склейка](https://milonya.ru/uslugi/uf-skleyka-stekla/) | от 1 400 ₽ |
+| Замер | [Замер](https://milonya.ru/uslugi/zamer-stekla-zerkal/) | от 800 ₽ |
+| Монтаж | [Монтаж](https://milonya.ru/uslugi/montazh-stekla-zerkal/) | от 3 500 ₽ за м² |
+| Замена зеркал | [Замена зеркал](https://milonya.ru/uslugi/zamena-zerkal/) | от 500 ₽ |
+| Ремонт зеркал | [Ремонт зеркал](https://milonya.ru/uslugi/remont-zerkal/) | от 500 ₽ |
+| Реставрация зеркал | [Реставрация](https://milonya.ru/uslugi/restavratsiya-zerkal/) | от 500 ₽ |
 
 ## Указатель изделий
 
